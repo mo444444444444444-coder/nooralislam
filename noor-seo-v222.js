@@ -3,7 +3,7 @@
    Additive; changes nothing when no article is open. */
 (function(){
 'use strict';
-var SITE='نور الإسلام',BASE='https://mo444444444444444-coder.github.io/nooralislam/';
+var SITE='نور الإسلام',BASE='https://mo444444444444444-coder.github.io/HOKSH/';
 var PUBLISHER={'@type':'Organization','name':'نور الإسلام','url':BASE,'founder':{'@type':'Person','name':'محمد شعبان'}};
 var AUTHOR={'@type':'Person','name':'محمد شعبان'};
 function ensureMeta(){

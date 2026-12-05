@@ -2,7 +2,7 @@
 global.window=global;global.document={getElementById(){return null},addEventListener(){},querySelector(){return null},querySelectorAll(){return[]}};
 const fs=require('fs'),path=require('path');const root=path.join(__dirname,'..');
 for(const f of ['noor-content.js','noor-expansion.js','noor-prophets.js','knowledge-data.js','noor-aqeedah-uloom.js','noor-seerah-fiqh.js']){try{(0,eval)(fs.readFileSync(path.join(root,f),'utf8'))}catch(e){}}
-const K=window.NOOR_KNOWLEDGE,L=window.NOOR_LESSONS||{};const BASE='https://mo444444444444444-coder.github.io/nooralislam/';
+const K=window.NOOR_KNOWLEDGE,L=window.NOOR_LESSONS||{};const BASE='https://mo444444444444444-coder.github.io/HOKSH/';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s||'').replace(/\s*(عليه السلام|ﷺ)\s*/g,'').trim();
 const en=['adam','idris','nuh','hud','salih','ibrahim','lut','ismail','ishaq','yaqub','yusuf','ayyub','shuayb','musa','harun','dhul-kifl','dawud','sulayman','ilyas','alyasa','yunus','zakariyya','yahya','isa','muhammad'];

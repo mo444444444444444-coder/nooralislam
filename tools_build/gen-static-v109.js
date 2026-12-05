@@ -1,6 +1,6 @@
 // Generates static, crawlable pages for the occasions and new-Muslim guide (content mirrors the JS-rendered sections).
 const fs=require('fs');const D=require('../noor-occasions-data.js');
-const B='https://mo444444444444444-coder.github.io/nooralislam/';
+const B='https://mo444444444444444-coder.github.io/HOKSH/';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const css='body{margin:0;background:#fbf8f1;color:#14241f;font-family:Cairo,sans-serif;line-height:2}header{background:linear-gradient(135deg,#0b3d2e,#12604a);color:#fff;padding:32px 20px;text-align:center}header a{color:#f2dca0}h1{margin:8px 0;font-size:clamp(28px,6vw,46px)}main{max-width:820px;margin:0 auto;padding:20px 18px}article{border:1px solid #cfd8d2;border-radius:16px;padding:16px;margin:14px 0;background:#fff}h2{color:#0b3d2e;margin:0}.g{background:#f3e5b8;padding:0 8px;border-radius:6px}.d{background:#eef0ec;border-radius:10px;padding:10px;margin-top:8px}a{color:#0b3d2e}';
 function page(file,title,desc,h1,body,extra){const url=B+'learn/'+file;
